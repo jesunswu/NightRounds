@@ -1,6 +1,6 @@
-# 夜间查房 · Night Rounds
+# 甜蜜疯人院 · Sweet Asylum
 
-[![夜间查房 · Night Rounds](./share.jpg)](https://jesunswu.github.io/NightRounds/)
+[![甜蜜疯人院 · Sweet Asylum](./share.jpg)](https://jesunswu.github.io/NightRounds/)
 
 > 「姐，是我。别出声，护士长还在查房。」
 
@@ -12,9 +12,9 @@
 
 The phone rings in an abandoned hospital. You know the voice on the line. It's your little sister, and you haven't heard from her in seven years.
 
-Explore five floors, piece together the records and survive the night. A first-person horror game under 1 MB. Contains jump scares, blood and flashing lights.
+Explore five floors, piece together the records and survive the night. This first-person horror game fits in a single HTML file under 300 KB. Contains jump scares, blood and flashing lights.
 
-The game follows your browser’s preferred language. Choose **English** or **中文** on the main menu to switch. Your progress stays on the browser and site where you played.
+The game follows your browser’s preferred language. Choose **English** or **Chinese** on the main menu to switch. Your progress stays on the browser and site where you played.
 
 ## 怎么玩
 
